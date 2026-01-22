@@ -1,0 +1,9 @@
+# Local state files
+.claude/prd-loop.local.md
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/

@@ -1,0 +1,29 @@
+{
+  "name": "ralph-prd-loop",
+  "version": "1.0.0",
+  "description": "Story-driven iteration loop for Claude Code. Works through user stories in prd.json until all acceptance criteria are met.",
+  "author": "Claude Code User",
+  "commands": [
+    {
+      "name": "prd-loop",
+      "description": "Start PRD loop to iterate through user stories",
+      "file": "commands/prd-loop.md"
+    },
+    {
+      "name": "prd-status",
+      "description": "Show current PRD loop status and story progress",
+      "file": "commands/prd-status.md"
+    },
+    {
+      "name": "prd-cancel",
+      "description": "Cancel active PRD loop",
+      "file": "commands/prd-cancel.md"
+    },
+    {
+      "name": "prd-help",
+      "description": "Show PRD loop plugin help",
+      "file": "commands/help.md"
+    }
+  ],
+  "hooks": "hooks/hooks.json"
+}
